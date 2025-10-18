@@ -1,0 +1,5 @@
+int main()
+{
+  printf("This is the first prog");
+  system("pause");
+}
